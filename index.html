@@ -1,0 +1,607 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Tanu ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- FLOATING LOVE HEARTS -->
+    <div class="hearts-container" id="hearts"></div>
+
+
+    <!-- =================================
+         PAGE 1: TEDDY WELCOME
+    ================================== -->
+
+    <section class="page active" id="page1">
+
+        <div class="teddy-container">
+
+            <img
+                src="images/birthday-teddies.png.png"
+                alt="Birthday teddy bears"
+                class="teddy-image">
+
+        </div>
+
+        <button class="next-btn" onclick="nextPage()">
+            Let's Begin ❤️ →
+        </button>
+
+    </section>
+
+
+
+
+
+<!-- PAGE 2: VINTAGE BIRTHDAY LETTER -->
+
+<section class="page" id="page2">
+
+    <!-- BACKGROUND PHOTO COLLAGE -->
+    <div class="photo-collage">
+
+        <img src="images/photo1%20(1).jpg"
+             class="memory-photo photo-one"
+             alt="Our memory 1">
+
+        <img src="images/photo1%20(2).jpg"
+             class="memory-photo photo-two"
+             alt="Our memory 2">
+
+        <img src="images/photo1%20(3).jpg"
+             class="memory-photo photo-three"
+             alt="Our memory 3">
+
+        <img src="images/photo1%20(4).jpg"
+             class="memory-photo photo-four"
+             alt="Our memory 4">
+
+        <img src="images/photo1%20(5).jpg"
+             class="memory-photo photo-five"
+             alt="Our memory 5">
+
+    </div>
+
+
+    <!-- LETTER HEADING -->
+    <div class="letter-heading">
+        <p>A LITTLE SOMETHING FROM MY HEART</p>
+        <h1>A Letter For You ❤️</h1>
+    </div>
+
+
+    <!-- LETTER AND ENVELOPE -->
+    <div class="vintage-letter-container">
+
+        <!-- LETTER PAPER -->
+        <div class="letter-paper">
+
+            <p class="letter-date">22 January 2027</p>
+
+            <h2>My Dearest Tanu,</h2>
+
+            <div class="letter-content">
+
+                <p>
+                    My love, today is all about you.
+                    I wish I could put into words how
+                    special you are to me.
+                </p>
+
+                <p>
+                    You make my world more beautiful
+                    just by being in it. Every smile,
+                    every little moment and every memory
+                    with you means so much to me.
+                </p>
+
+                <p>
+                    Happy Birthday, my princess.
+                    May your life always be filled with
+                    happiness, love and endless smiles.
+                </p>
+
+                <p class="letter-ending">
+                    Forever yours,<br>
+                    Your Love ❤️
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PINK ENVELOPE -->
+        <div class="vintage-envelope" id="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-flap"></div>
+
+            <button class="wax-seal"
+                    id="openLetter"
+                    aria-label="Open birthday letter">
+                ❤️
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- LETTER INSTRUCTION -->
+    <p class="letter-instruction">
+        Open the little envelope, my love 💌
+    </p>
+
+
+    <!-- NAVIGATION -->
+    <button class="next-btn" onclick="nextPage()">
+        Next Surprise ❤️ →
+    </button>
+
+    <button class="back-btn" onclick="previousPage()">
+        ← Previous
+    </button>
+
+</section>
+
+
+<!-- PAGE 3: 10 THINGS I LOVE ABOUT YOU -->
+
+<section class="page" id="page3">
+
+    <div class="reasons-heading">
+        <p>JUST A FEW REASONS FROM MY HEART 💗</p>
+
+        <h1>10 Things I Love</h1>
+
+        <h2>About You, Tanu ❤️</h2>
+
+        <p class="reasons-subtitle">
+            There are a million reasons, but here are ten special ones.
+            Click each heart to discover one!
+        </p>
+    </div>
+
+    <div class="reasons-grid">
+
+        <!-- CARD 1 -->
+        <div class="reason-card">
+            <div class="reason-inner">
+                <div class="reason-front">
+                    <span>01</span>
+                    <div>❤️</div>
+                    <p>Tap to reveal</p>
+                </div>
+                <div class="reason-back">
+                    <h3>Your Smile 😊</h3>
+                    <p>Your smile has a magical way of making even my worst days beautiful.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="reason-card">
+            <div class="reason-inner">
+                <div class="reason-front">
+                    <span>02</span>
+                    <div>❤️</div>
+                    <p>Tap to reveal</p>
+                </div>
+                <div class="reason-back">
+                    <h3>Your Beautiful Heart 💗</h3>
+                    <p>I love how caring, kind and beautiful you are from the inside.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="reason-card">
+            <div class="reason-inner">
+                <div class="reason-front">
+                    <span>03</span>
+                    <div>❤️</div>
+                    <p>Tap to reveal</p>
+                </div>
+                <div class="reason-back">
+                    <h3>Your Cute Expressions 🥰</h3>
+                    <p>Every little expression of yours makes me fall for you all over again.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="reason-card">
+            <div class="reason-inner">
+                <div class="reason-front">
+                    <span>04</span>
+                    <div>❤️</div>
+                    <p>Tap to reveal</p>
+                </div>
+                <div class="reason-back">
+                    <h3>You Make Me Happy 🌸</h3>
+                    <p>Even an ordinary moment becomes special when I spend it with you.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="reason-card">
+            <div class="reason-inner">
+                <div class="reason-front">
+                    <span>05</span>
+                    <div>❤️</div>
+                    <p>Tap to reveal</p>
+                </div>
+                <div class="reason-back">
+                    <h3>Your Understanding 💕</h3>
+                    <p>I love how you understand me and make me feel accepted just as I am.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="reason-card">
+            <div class="reason-inner">
+                <div class="reason-front">
+                    <span>06</span>
+                    <div>❤️</div>
+                    <p>Tap to reveal</p>
+                </div>
+                <div class="reason-back">
+                    <h3>Your Sweet Voice 🎶</h3>
+                    <p>Hearing your voice is one of those little things that makes my day better.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 7 -->
+        <div class="reason-card">
+            <div class="reason-inner">
+                <div class="reason-front">
+                    <span>07</span>
+                    <div>❤️</div>
+                    <p>Tap to reveal</p>
+                </div>
+                <div class="reason-back">
+                    <h3>Your Little Habits 🦋</h3>
+                    <p>Even your smallest habits are precious to me because they make you uniquely you.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 8 -->
+        <div class="reason-card">
+            <div class="reason-inner">
+                <div class="reason-front">
+                    <span>08</span>
+                    <div>❤️</div>
+                    <p>Tap to reveal</p>
+                </div>
+                <div class="reason-back">
+                    <h3>Your Strength ✨</h3>
+                    <p>I admire the way you face life and keep being your wonderful self.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 9 -->
+        <div class="reason-card">
+            <div class="reason-inner">
+                <div class="reason-front">
+                    <span>09</span>
+                    <div>❤️</div>
+                    <p>Tap to reveal</p>
+                </div>
+                <div class="reason-back">
+                    <h3>Our Memories 📸</h3>
+                    <p>Every moment with you becomes a memory I wish I could keep forever.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 10 -->
+        <div class="reason-card">
+            <div class="reason-inner">
+                <div class="reason-front">
+                    <span>10</span>
+                    <div>❤️</div>
+                    <p>Tap to reveal</p>
+                </div>
+                <div class="reason-back">
+                    <h3>Simply Because You're You ❤️</h3>
+                    <p>I don't need a reason to love you. Being you is already everything.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="next-btn" onclick="nextPage()">
+        Next Surprise ❤️ →
+    </button>
+
+    <button class="back-btn" onclick="previousPage()">
+        ← Previous
+    </button>
+
+</section>
+
+
+<!-- PAGE 4: BIRTHDAY SURPRISE -->
+
+<section class="page" id="page4">
+
+    <div class="surprise-heading">
+        <p>YOUR SPECIAL DAY IS HERE 💗</p>
+        <h1>A Birthday Surprise!</h1>
+        <p>A little celebration, made with endless love.</p>
+    </div>
+
+    <!-- STAGE 1: BLOW THE CANDLES -->
+
+    <div class="surprise-stage" id="candleStage">
+
+        <h2>First, Make a Birthday Wish! 🎂</h2>
+        <p>Close your eyes and make a wish, princess!</p>
+
+        <div class="birthday-cake" id="birthdayCake">
+
+            <div class="candles" id="candles">
+                <span class="candle">🕯️</span>
+                <span class="candle">🕯️</span>
+                <span class="candle">🕯️</span>
+            </div>
+
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+
+        </div>
+
+        <button class="next-btn" id="blowCandles">
+            Blow the Candles ❤️
+        </button>
+
+    </div>
+
+
+    <!-- STAGE 2: BIRTHDAY VIDEO -->
+
+    <div class="surprise-stage hidden" id="videoStage">
+
+        <h2>Happy Birthday, My Princess! 🎉</h2>
+        <p>This little celebration is just for you ❤️</p>
+
+        <video
+            id="birthdayVideo"
+            class="birthday-video"
+            playsinline
+            preload="metadata">
+
+            <source src="videos/birthday-surprise.mp4" type="video/mp4">
+
+            Your browser does not support video playback.
+
+        </video>
+
+        <p>Made with all my love for you 💗</p>
+
+    </div>
+
+
+
+<!-- STAGE 3: CUT THE CAKE -->
+
+<div class="surprise-stage hidden" id="cakeStage">
+
+    <h2>Now Let's Cut Your Birthday Cake! 🎂</h2>
+
+    <p>Click the cake to cut it, Tanu! ❤️</p>
+
+    <div class="cake-cut-area">
+
+        <div class="cut-cake" id="cutCake">
+
+            <span class="knife">🔪</span>
+            <span class="cake-emoji">🎂</span>
+
+        </div>
+
+    </div>
+
+    <p id="cakeMessage" class="cake-message hidden">
+        Yayyyy! Happy Birthday, Tanu! 🎉
+
+        <span class="clapping">
+            👏 🧸 👏 🐻 👏
+        </span>
+
+        Everyone is celebrating you! ❤️
+    </p>
+
+</div>
+
+
+
+
+<!-- STAGE 4: THREE PROMISE GIFTS -->
+
+<div class="surprise-stage hidden" id="giftStage">
+
+    <h2>Three Little Gifts for You 🎁</h2>
+
+    <p>
+        Each gift holds a promise from my heart.
+        Open them one by one, my love. ❤️
+    </p>
+
+    <div class="gift-container">
+
+        <!-- PROMISE ONE -->
+        <div class="gift-card">
+
+            <div class="gift-box" data-gift="1">
+                🎁
+            </div>
+
+            <h3>Promise One 💗</h3>
+
+            <div class="gift-promise hidden" id="giftPromise1">
+                I promise to stand beside you in every situation,
+                support your dreams, and celebrate every little
+                achievement of yours. You will never have to face
+                life's challenges alone. ❤️
+            </div>
+
+        </div>
+
+
+        <!-- PROMISE TWO -->
+        <div class="gift-card">
+
+            <div class="gift-box" data-gift="2">
+                🎁
+            </div>
+
+            <h3>Promise Two 💞</h3>
+
+            <div class="gift-promise hidden" id="giftPromise2">
+                I promise to keep choosing you, every single day.
+                Through our silly fights, endless laughter,
+                difficult moments, and beautiful memories,
+                my heart will always find its way back to you. 💗
+            </div>
+
+        </div>
+
+
+        <!-- PROMISE THREE -->
+        <div class="gift-card">
+
+            <div class="gift-box" data-gift="3">
+                🎁
+            </div>
+
+            <h3>Promise Three ❤️</h3>
+
+            <div class="gift-promise hidden" id="giftPromise3">
+                I promise to make you smile, respect your feelings,
+                listen to your heart, and never stop making you feel
+                special. I don't promise a perfect life, but I promise
+                to make every effort to make it beautiful with you. 💍
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- NAVIGATION -->
+
+<button class="next-btn hidden" id="finalSurprise"
+        onclick="nextPage()">
+    One Last Surprise ❤️ →
+</button>
+
+<button class="back-btn" onclick="previousPage()">
+    ← Previous
+</button>
+
+</section>
+
+<!-- PAGE 5: FOREVER YOURS -->
+
+<section class="page" id="page5">
+
+    <div class="forever-container">
+
+        <div class="forever-hearts">
+            💗 💖 💕
+        </div>
+
+        <h1>Forever Yours, Tanu ❤️</h1>
+
+        <h2>My Favourite Person, My Forever Happiness</h2>
+
+        <div class="forever-letter">
+
+            My Dearest Tanu,
+
+            <p>
+                Today is your special day, but honestly,
+                you are the reason so many of my days feel special.
+            </p>
+
+            <p>
+                I may not have the perfect words to explain
+                how much you mean to me, but I want you to know
+                that having you in my life is one of my
+                favourite blessings.
+            </p>
+
+            <p>
+                I wish you endless happiness, beautiful dreams,
+                unlimited smiles, and all the love your heart deserves.
+            </p>
+
+            <p>
+                No matter how many birthdays come and go,
+                I hope I get to celebrate many more of them
+                with you.
+            </p>
+
+            <h3>Happy Birthday, My Love! 🎂</h3>
+
+            <h2>Forever and Always Yours ❤️</h2>
+
+        </div>
+
+        <div class="forever-signature">
+            Made with endless love, just for you. 💗
+        </div>
+
+    </div>
+
+    <button class="back-btn" onclick="previousPage()">
+        ← Previous
+    </button>
+
+</section>
+
+
+<!-- BACKGROUND BIRTHDAY MUSIC -->
+<audio id="backgroundMusic" loop>
+    <source src="music/happy-birthday.mp3" type="audio/mpeg">
+</audio>
+
+<!-- JAVASCRIPT -->
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>
